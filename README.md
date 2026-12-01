@@ -11,4 +11,6 @@ Open-source browser games, interactive fiction tools, and local-first data utili
 
 [FileLedger](https://github.com/YHQT-code/hanziva-fileledger) checks file deliveries with SHA-256 manifests. [RunReceipt](https://github.com/YHQT-code/hanziva-runreceipt) records a command’s inputs, outputs and exit state.
 
+[HANZIVA Checks MCP](https://github.com/YHQT-code/hanziva-checks-mcp) adds StoryGraph and BundleDiff checks to local MCP clients.
+
 [Browse the full project catalog](https://yhqt-code.github.io/hanziva-labs/)
