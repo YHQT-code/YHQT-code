@@ -9,8 +9,10 @@ Open-source browser games, interactive fiction tools, and local-first data utili
 | [BundleDiff](https://yhqt-code.github.io/hanziva-bundlediff/?example=1) | Find files that changed, even when the byte count stayed the same. | [GitHub](https://github.com/YHQT-code/hanziva-bundlediff) |
 | [DataKit](https://yhqt-code.github.io/hanziva-datakit/#workbench) | Explore a seven-order example of cleaning and checking tabular data. | [GitHub](https://github.com/YHQT-code/hanziva-datakit) |
 
-[FileLedger](https://github.com/YHQT-code/hanziva-fileledger) checks file deliveries with SHA-256 manifests. [RunReceipt](https://github.com/YHQT-code/hanziva-runreceipt) records a command’s inputs, outputs and exit state.
+[中文 CSV 对账工具](https://yhqt-code.github.io/hanziva-labs/datakit/compare/zh/) · [中文 CSV 合并预检](https://yhqt-code.github.io/hanziva-labs/datakit/join/zh/)
 
-[HANZIVA Checks MCP](https://github.com/YHQT-code/hanziva-checks-mcp) adds StoryGraph and BundleDiff checks to local MCP clients.
+[FileLedger](https://github.com/YHQT-code/hanziva-fileledger) checks file deliveries with SHA-256 manifests. [RunReceipt](https://github.com/YHQT-code/hanziva-runreceipt) records a command’s inputs, outputs and exit state. [Check a sample receipt in your browser](https://yhqt-code.github.io/hanziva-bundlediff/?example=1#receipt-results)
+
+[HANZIVA Checks MCP](https://github.com/YHQT-code/hanziva-checks-mcp) checks branching stories, compares file manifests and audits CSV joins from a local MCP client. [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=hanziva-checks-mcp)
 
 [Browse the full project catalog](https://yhqt-code.github.io/hanziva-labs/)
